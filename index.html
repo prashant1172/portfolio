@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prashant Mishra - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <nav>
+    <div class="logo">Prashant</div>
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="theme-toggle">🌙</button>
+  </nav>
+
+ 
+  <section id="home" class="hero">
+    <h1>Hello, I'm <span class="highlight">Prashant Mishra</span></h1>
+    <p class="typing"></p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="reveal">
+    <h2>About Me</h2>
+    <p>B.Tech student at KIET (AKTU) passionate about <b>backend development</b>, <b>problem solving</b>, and <b>data analytics</b>. I love building efficient web applications and exploring machine learning.</p>
+  </section>
+
+ 
+  <section id="skills" class="reveal">
+    <h2>Skills</h2>
+    <div class="skill-grid">
+      <div class="skill">Python</div>
+      <div class="skill">Django</div>
+      <div class="skill">FastAPI</div>
+      <div class="skill">HTML/CSS/JS</div>
+      <div class="skill">SQL</div>
+      <div class="skill">Machine Learning</div>
+    </div>
+  </section>
+
+
+  <section id="projects" class="reveal">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <h3>Doctor Patient Portal</h3>
+        <p>Django-based system with dashboards and medical record uploads.</p>
+        <a href="https://github.com/prashant1172/doctor-patient-portal" target="_blank" class="btn-link">🔗 GitHub</a>
+      </div>
+      <div class="project">
+        <h3>Resume Feedback Agent</h3>
+        <p>AI-powered resume evaluation using LangChain + Streamlit.</p>
+        <a href="https://github.com/prashant1172/resume-feedback-agent" target="_blank" class="btn-link">🔗 GitHub</a>
+      </div>
+      <div class="project">
+        <h3>Summarizer App</h3>
+        <p>FastAPI + Transformers app for summarizing PDFs and text docs.</p>
+        <a href="https://github.com/prashant1172/summarizer-app" target="_blank" class="btn-link">🔗 GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="reveal">
+    <h2>Experience</h2>
+    <p><strong>Machine Learning Intern – Vehicle Count Project</strong><br>
+    Qualix Info Solutions (July 2025 – Present)<br>
+    Built real-time vehicle detection system using YOLOv8 + OpenCV with MySQL integration.</p>
+  </section>
+
+ 
+  <section id="contact" class="reveal">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p>Or connect with me here:</p>
+    <p>📧 <a href="mailto:pmishra1604@gmail.com">pmishra1604@gmail.com</a></p>
+    <p>🔗 <a href="https://linkedin.com/in/prashant-mishra-a8999425a" target="_blank">LinkedIn</a> | 
+       <a href="https://github.com/prashant1172" target="_blank">GitHub</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Prashant Mishra</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
